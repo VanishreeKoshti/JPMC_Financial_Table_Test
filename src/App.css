@@ -1,0 +1,36 @@
+table {
+  border-collapse: collapse;
+  width: 80%;
+  margin: auto;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  cursor: pointer;
+  background-color: #f5f5f5;
+}
+
+.equities {
+  background-color: #e6f0ff;
+}
+
+.macro {
+  background-color: white;
+}
+
+.credit {
+  background-color: #e6ffe6;
+}
+
+.positive {
+  color: blue;
+}
+
+.negative {
+  color: red;
+}
